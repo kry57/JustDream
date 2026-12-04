@@ -1,0 +1,9 @@
+﻿.vs/
+**/bin/
+**/obj/
+**/.vs/
+*.user
+*.suo
+*.cache
+.env
+appsettings.Development.json
