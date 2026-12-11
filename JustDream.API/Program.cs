@@ -1,3 +1,6 @@
+using JustDream.Infrastructure;
+using JustDream.Application;
+using Scalar.AspNetCore;
 
 namespace JustDream.API
 {
@@ -9,6 +12,11 @@ namespace JustDream.API
 
             // Add services to the container.
 
+            // DI-Container
+            builder.Services.AddInfrastructure(builder.Configuration);
+            builder.Services.AddApplication(builder.Configuration);
+
+
             builder.Services.AddControllers();
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             builder.Services.AddOpenApi();
@@ -19,6 +27,7 @@ namespace JustDream.API
             if (app.Environment.IsDevelopment())
             {
                 app.MapOpenApi();
+                app.MapScalarApiReference();
             }
 
             app.UseHttpsRedirection();

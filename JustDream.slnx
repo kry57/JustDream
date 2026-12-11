@@ -1,3 +1,6 @@
 <Solution>
   <Project Path="JustDream.API/JustDream.API.csproj" />
+  <Project Path="JustDream.Application/JustDream.Application.csproj" />
+  <Project Path="JustDream.Domain/JustDream.Domain.csproj" />
+  <Project Path="JustDream.Infrastructure/JustDream.Infrastructure.csproj" />
 </Solution>
